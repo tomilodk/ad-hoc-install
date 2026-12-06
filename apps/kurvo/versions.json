@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7099.0",
+    "commit": "384a436",
+    "message": "Merge pull request #1716 from tomilodk/integrate-batch-5",
+    "date": "2026-12-06 12:39 UTC"
+  },
+  {
     "version": "1.6981.0",
     "commit": "46f0159",
     "message": "Merge pull request #1681 from tomilodk/integrate-overnight-batch",
