@@ -3,7 +3,7 @@
   "version": "1.6981.0",
   "commit": "46f0159",
   "message": "Merge pull request #1681 from tomilodk/integrate-overnight-batch",
-  "date": "2026-12-06 02:03 UTC",
+  "date": "2026-12-06 02:29 UTC",
   "bundle": "app.kurvo.test",
   "downloadBaseUrl": "https://pub-19ee8613ca7d4862bc40bb299d198039.r2.dev",
   "registerDeviceUrl": "https://expo.dev/register-device/dcace71a-71b7-4bf3-b6c6-2bd6c3a326ae"
