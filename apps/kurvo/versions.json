@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7617.0",
+    "commit": "5542d19",
+    "message": "Merge branch 'fix-mapbox-image-queue-race'",
+    "date": "2026-12-10 22:58 UTC"
+  },
+  {
     "version": "1.7612.0",
     "commit": "c436e69",
     "message": "Merge branch 'fix/ios-missing-purpose-strings'",
