@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.7780.0",
+    "commit": "31e8b75",
+    "message": "Merge branch 'fix-drawer-opaque'",
+    "date": "2026-12-19 14:44 UTC"
+  },
+  {
     "version": "1.7747.0",
     "commit": "ec70d37",
     "message": "Merge branch 'chore-update-packages'",
