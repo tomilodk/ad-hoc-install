@@ -1,9 +1,9 @@
 {
   "title": "Kurvo",
-  "version": "1.8002.0",
-  "commit": "18d3cc6",
-  "message": "Merge group rides (1 branch)",
-  "date": "2026-12-25 12:16 UTC",
+  "version": "1.8021.0",
+  "commit": "961dbbf",
+  "message": "Merge the map marker fix and the new car controls (2 branches)",
+  "date": "2026-12-27 14:02 UTC",
   "bundle": "app.kurvo.test",
   "downloadBaseUrl": "https://pub-19ee8613ca7d4862bc40bb299d198039.r2.dev",
   "registerDeviceUrl": "https://expo.dev/register-device/dcace71a-71b7-4bf3-b6c6-2bd6c3a326ae"

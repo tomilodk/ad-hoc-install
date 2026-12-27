@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.8021.0",
+    "commit": "961dbbf",
+    "message": "Merge the map marker fix and the new car controls (2 branches)",
+    "date": "2026-12-27 14:02 UTC"
+  },
+  {
     "version": "1.8002.0",
     "commit": "18d3cc6",
     "message": "Merge group rides (1 branch)",
