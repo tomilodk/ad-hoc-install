@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.8065.0",
+    "commit": "929de0e",
+    "message": "Merge the OSRM image that serves compact data, with rebuilt route lab graphs (1 branch)",
+    "date": "2026-12-28 16:57 UTC"
+  },
+  {
     "version": "1.8021.0",
     "commit": "961dbbf",
     "message": "Merge the map marker fix and the new car controls (2 branches)",
